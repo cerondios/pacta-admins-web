@@ -1,0 +1,26 @@
+.gitignore
+  h_c49f5768e8ddb0 1-41
+package.json
+  s_6ec4cdb6eee1d7::t_1f34ee3260e591 6-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "09a38516bb5d01bc861c31c4c75f15311a26328f",
+  "prompts": {},
+  "humans": {
+    "h_c49f5768e8ddb0": {
+      "author": "wtaborda_meli <wilder.taborda@mercadolibre.com.co>"
+    }
+  },
+  "sessions": {
+    "s_6ec4cdb6eee1d7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a5c9a58e-62fa-4278-a8c8-15c025587995",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "wtaborda_meli <wilder.taborda@mercadolibre.com.co>"
+    }
+  }
+}
