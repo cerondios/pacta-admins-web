@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/wildersamueltabordaceron/Downloads/pacta-app -type d -not -path '*/node_modules/*' -not -path '*/.next/*' | head -50)",
+      "Read(//Users/wildersamueltabordaceron/Downloads/pacta-app/**)"
+    ]
+  }
+}

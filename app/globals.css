@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* ── Design tokens ── */
+:root {
+  --teal:       #1A7A6E;
+  --teal-l:     #22A696;
+  --teal-xl:    #E0F2F1;
+  --teal-d:     #0F5249;
+  --navy:       #0D1B2A;
+  --warm:       #E8472A;
+  --warm-l:     #FDE3E0;
+  --sand:       #F5F0E8;
+  --g1:         #6B7280;
+  --g2:         #9CA3AF;
+  --g3:         #E5E7EB;
+  --g4:         #F7F7F7;
+  --white:      #ffffff;
+  --success:    #16A34A;
+  --success-l:  #DCFCE7;
+  --warning:    #D97706;
+  --warning-l:  #FEF3C7;
+  --danger:     #DC2626;
+  --danger-l:   #FEE2E2;
+}
+
+/* ── Tailwind v4 theme ── */
+@theme {
+  --color-teal:       #1A7A6E;
+  --color-teal-l:     #22A696;
+  --color-teal-xl:    #E0F2F1;
+  --color-teal-d:     #0F5249;
+  --color-navy:       #0D1B2A;
+  --color-warm:       #E8472A;
+  --color-warm-l:     #FDE3E0;
+  --color-sand:       #F5F0E8;
+  --color-g1:         #6B7280;
+  --color-g2:         #9CA3AF;
+  --color-g3:         #E5E7EB;
+  --color-g4:         #F7F7F7;
+  --color-success:    #16A34A;
+  --color-success-l:  #DCFCE7;
+  --color-warning:    #D97706;
+  --color-warning-l:  #FEF3C7;
+  --color-danger:     #DC2626;
+  --color-danger-l:   #FEE2E2;
+
+  --font-sans:         'DM Sans', sans-serif;
+  --font-serif-display:'DM Serif Display', serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-sans);
+  color: var(--navy);
+  background: var(--white);
+}
+
+.font-serif { font-family: 'DM Serif Display', serif; }
+
+@keyframes dbModalIn {
+  from { transform: scale(.94) translateY(14px); opacity: 0; }
+  to   { transform: scale(1) translateY(0);       opacity: 1; }
+}
+
+.animate-db-modal-in { animation: dbModalIn .3s cubic-bezier(.4,0,.2,1); }
+.scrollbar-thin { scrollbar-width: thin; scrollbar-color: var(--g3) transparent; }
