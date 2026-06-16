@@ -1,0 +1,65 @@
+components/admin/AdminsTable.tsx
+  s_72b023079fe27c::t_970cedf46d4a8c 61
+  s_72b023079fe27c::t_05a888ff6ba224 118
+lib/api.ts
+  s_6ec4cdb6eee1d7::t_cc435a1f9770cd 8-9
+  s_72b023079fe27c::t_d48ee16f1ea375 78-83
+  s_6ec4cdb6eee1d7::t_fdf8abc98c91d7 60-77
+package.json
+  s_6ec4cdb6eee1d7::t_1f34ee3260e591 6-8
+.gitignore
+  h_c49f5768e8ddb0 1-41
+components/admin/ReviewQueue.tsx
+  s_72b023079fe27c::t_1b452d0f715444 134
+  s_72b023079fe27c::t_7fde8f348404a4 9-16
+  s_72b023079fe27c::t_6623230509d18d 173
+  s_72b023079fe27c::t_35d808ad06717d 3,25-133,168-172
+components/admin/CreateAdminModal.tsx
+  s_72b023079fe27c::t_5ebe6f76ffb1b2 22
+  s_72b023079fe27c::t_0630450252c79b 100
+  s_72b023079fe27c::t_e1afecb33bc979 8-21
+lib/types.ts
+  s_6ec4cdb6eee1d7::t_31701efbadd3ca 58-71
+app/dashboard/page.tsx
+  s_72b023079fe27c::t_f12852405df4b9 107
+  s_72b023079fe27c::t_a01d1abd51367a 91,101,108
+  s_6ec4cdb6eee1d7::t_424469d21068da 89-90,92-100,102-106,109-110
+  s_6ec4cdb6eee1d7::t_9452fcc89b575e 8-10
+  s_72b023079fe27c::t_947e5dafd3d0cc 11
+  s_6ec4cdb6eee1d7::t_18f6cf90eef045 44-45
+.claude/settings.local.json
+  s_6ec4cdb6eee1d7::t_43e741f96ea71f 1-8
+components/admin/CreateComplianceConfigModal.tsx
+  s_6ec4cdb6eee1d7::t_16cd3944bd5ee3 1-111
+components/admin/ComplianceConfigs.tsx
+  s_6ec4cdb6eee1d7::t_1faaec15463103 1-153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "abfc9fd6695b7902e2a5ab6ea3a821788c1750e7",
+  "prompts": {},
+  "humans": {
+    "h_c49f5768e8ddb0": {
+      "author": "wtaborda_meli <wilder.taborda@mercadolibre.com.co>"
+    }
+  },
+  "sessions": {
+    "s_6ec4cdb6eee1d7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a5c9a58e-62fa-4278-a8c8-15c025587995",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": null
+    },
+    "s_72b023079fe27c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "23f49c07-97da-45ac-89f1-b732b6198ab5",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": null
+    }
+  }
+}
